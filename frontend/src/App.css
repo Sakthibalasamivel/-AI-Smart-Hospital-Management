@@ -1,0 +1,1897 @@
+/* * {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f1f5f9;
+
+}
+
+nav {
+
+    background: #087f8c;
+
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+}
+
+.form-container {
+
+    width: 400px;
+
+    margin: 40px auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px #ccc;
+
+}
+
+.form-container h2 {
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+input, select, textarea {
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    width: 100%;
+
+}
+
+button {
+
+    padding: 12px;
+
+    background: #087f8c;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background: #05616b;
+
+}
+
+.dashboard {
+
+    padding: 40px;
+
+    text-align: center;
+
+}
+
+.profile-card {
+
+    background: white;
+
+    max-width: 500px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    text-align: left;
+
+    line-height: 2;
+
+}
+
+.home {
+
+    text-align: center;
+
+    margin-top: 100px;
+
+} 
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #173b67;
+    padding: 15px;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.home {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.home-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.home-links a {
+    background: #1769aa;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.form-container {
+    width: 350px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px #ccc;
+}
+
+.form-container h2 {
+    text-align: center;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-container button,
+.profile-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.dashboard {
+    text-align: center;
+    padding: 30px;
+}
+
+.profile-card {
+    background: white;
+    width: 400px;
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px #ccc;
+    text-align: left;
+}
+.form-container select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.appointment-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.appointment-list .profile-card {
+    margin: 10px;
+}
+
+.profile-card button {
+    margin-bottom: 8px;
+}
+.form-container textarea {
+
+    width: 100%;
+
+    min-height: 90px;
+
+    padding: 12px;
+
+    margin: 10px 0;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-family: Arial, sans-serif;
+
+    resize: vertical;
+
+}
+
+.form-container label {
+
+    display: block;
+
+    text-align: left;
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+}
+
+.profile-card p {
+
+    line-height: 1.6;
+
+}
+
+.medicine-list {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 15px;
+
+}
+
+.medicine-list .profile-card {
+
+    width: 300px;
+
+    margin: 10px;
+
+}
+
+.medicine-list button {
+
+    margin-right: 8px;
+
+    width: 45%;
+
+}
+
+.form-container label {
+
+    display: block;
+
+    text-align: left;
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+}
+
+.billing-container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.billing-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.billing-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.billing-container input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.billing-container button {
+    padding: 12px;
+    background: #087f8c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.billing-container button:hover {
+    background: #05636d;
+}
+
+.bill-card {
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9fafa;
+}
+
+.bill-card h3 {
+    color: #087f8c;
+}
+
+.prediction-container {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.prediction-container h2 {
+    text-align: center;
+    color: #087f8c;
+}
+
+.symptom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.symptom-row select {
+    padding: 8px;
+    width: 100px;
+}
+
+.prediction-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #087f8c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.prediction-result {
+    margin-top: 25px;
+    padding: 20px;
+    background: #e9f8f8;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.prediction-card {
+    padding: 20px;
+    margin: 15px 0;
+    background: #f5fafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.chatbot-container {
+
+    max-width: 700px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+}
+
+.chatbot-container h2 {
+
+    text-align: center;
+
+    color: #087f8c;
+
+}
+
+.chat-window {
+
+    height: 400px;
+
+    overflow-y: auto;
+
+    padding: 15px;
+
+    background: #f5fafa;
+
+    border-radius: 8px;
+
+    margin-bottom: 15px;
+
+}
+
+.user {
+
+    background: #d8f3dc;
+
+    padding: 12px;
+
+    margin: 10px;
+
+    border-radius: 8px;
+
+    text-align: right;
+
+}
+
+.bot {
+
+    background: #e0f2f1;
+
+    padding: 12px;
+
+    margin: 10px;
+
+    border-radius: 8px;
+
+}
+
+.chatbot-container form {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+.chatbot-container input {
+
+    flex: 1;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+}
+
+.chatbot-container button {
+
+    padding: 12px 20px;
+
+    background: #087f8c;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+.medical-note {
+
+    font-size: 13px;
+
+    color: #666;
+
+    text-align: center;
+
+    margin-top: 15px;
+
+}
+.reports-container {
+
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+}
+
+.reports-container h2 {
+
+    text-align: center;
+
+    color: #087f8c;
+
+}
+
+.report-buttons {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+}
+
+.report-buttons button {
+
+    padding: 12px;
+
+    margin: 5px;
+
+    background: #087f8c;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+.report-table {
+
+    overflow-x: auto;
+
+}
+
+.report-table table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+}
+
+.report-table th,
+.report-table td {
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    text-align: left;
+
+}
+
+.report-table th {
+
+    background: #087f8c;
+
+    color: white;
+
+}
+
+.admin-login {
+
+    max-width: 400px;
+
+    margin: 80px auto;
+
+    padding: 30px;
+
+    background: white;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+    border-radius: 10px;
+
+    text-align: center;
+
+}
+
+.admin-login input {
+
+    width: 90%;
+
+    padding: 12px;
+
+    margin: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+}
+
+.admin-login button {
+
+    width: 95%;
+
+    padding: 12px;
+
+    background: #087f8c;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+.admin-dashboard {
+
+    padding: 30px;
+
+}
+
+.dashboard-cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+    margin-top: 30px;
+
+}
+
+.dashboard-card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+    text-align: center;
+
+}
+
+ .dashboard-card h2 {
+
+    color: #087f8c;
+
+    font-size: 30px;
+
+} 
+ */
+
+ /* old css */
+
+
+
+
+
+
+
+/* new css */
+
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* =====================================
+   1. GLOBAL VARIABLES
+===================================== */
+
+:root {
+    --primary: #0284c7;
+    --primary-dark: #075985;
+    --primary-light: #e0f2fe;
+
+    --secondary: #7c3aed;
+    --accent: #0d9488;
+    --success: #059669;
+    --danger: #e11d48;
+    --warning: #d97706;
+
+    --bg-canvas: #f1f5f9;
+    --surface: #ffffff;
+    --surface-subtle: #f8fafc;
+
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --text-soft: #64748b;
+
+    --border: #e2e8f0;
+
+    --shadow-sm: 0 3px 12px rgba(15, 76, 129, 0.06);
+    --shadow-md: 0 12px 32px rgba(15, 76, 129, 0.10);
+    --shadow-lg: 0 20px 45px rgba(2, 132, 199, 0.18);
+
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+}
+
+/* =====================================
+   2. GLOBAL RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body,
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background:
+        radial-gradient(circle at 5% 5%, rgba(2,132,199,.10), transparent 30%),
+        radial-gradient(circle at 95% 10%, rgba(13,148,136,.09), transparent 30%),
+        var(--bg-canvas);
+
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+a {
+    transition: .25s ease;
+}
+
+/* =====================================
+   3. NAVBAR
+===================================== */
+
+.navbar,
+nav {
+    width: 100%;
+    min-height: 76px;
+    padding: 15px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    background: linear-gradient(
+        120deg,
+        #082f49,
+        #0369a1,
+        #0284c7,
+        #0d9488
+    );
+
+    color: white;
+
+    box-shadow: 0 8px 25px rgba(2,132,199,.20);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar h2,
+nav h2 {
+    color: white;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.navbar a,
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 10px;
+}
+
+.navbar a:hover,
+nav a:hover {
+    background: white;
+    color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   4. HOME PAGE
+===================================== */
+
+.home {
+    width: 100%;
+    min-height: 80vh;
+    padding: 85px 5%;
+
+    text-align: center;
+
+    background:
+        radial-gradient(circle at top left, #dbeafe, transparent 45%),
+        radial-gradient(circle at bottom right, #ccfbf1, transparent 40%),
+        #f8fafc;
+}
+
+.home h1 {
+    font-size: clamp(30px, 4vw, 55px);
+    font-weight: 800;
+
+    background: linear-gradient(
+        120deg,
+        #075985,
+        #0284c7,
+        #0d9488
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    margin-bottom: 20px;
+}
+
+.home h2 {
+    font-size: 23px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.home p {
+    max-width: 850px;
+    margin: auto;
+
+    color: var(--text-soft);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.home-links,
+.role-links {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.home-links a,
+.role-links a {
+    padding: 22px;
+    min-height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: white;
+    color: var(--primary-dark);
+
+    border: 1px solid #dbeafe;
+    border-left: 5px solid var(--primary);
+
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.home-links a:hover,
+.role-links a:hover {
+    background: linear-gradient(135deg, #075985, #0284c7);
+    color: white;
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* =====================================
+   5. PAGE CONTAINERS
+===================================== */
+
+.dashboard,
+.admin-dashboard,
+.doctor-dashboard,
+.patient-dashboard,
+.portal-page,
+.page-container {
+    width: 94%;
+    max-width: 1600px;
+    margin: 35px auto;
+    padding: 35px;
+
+    background: rgba(255,255,255,.95);
+
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    box-shadow: var(--shadow-md);
+
+    animation: fadeUp .5s ease;
+}
+
+.dashboard h1,
+.admin-dashboard h1,
+.doctor-dashboard h1,
+.patient-dashboard h1 {
+    color: var(--primary-dark);
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.dashboard h2,
+.admin-dashboard h2,
+.doctor-dashboard h2,
+.patient-dashboard h2 {
+    color: var(--text-main);
+    margin: 20px 0;
+}
+
+/* =====================================
+   6. DASHBOARD STATISTICS
+===================================== */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.dashboard-card {
+    padding: 28px;
+    min-height: 175px;
+
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #075985,
+        #0284c7
+    );
+
+    color: white;
+
+    box-shadow: 0 12px 28px rgba(2,132,199,.20);
+
+    transition: .3s ease;
+}
+
+.dashboard-card:nth-child(2) {
+    background: linear-gradient(135deg, #047857, #0d9488);
+}
+
+.dashboard-card:nth-child(3) {
+    background: linear-gradient(135deg, #6d28d9, #8b5cf6);
+}
+
+.dashboard-card:nth-child(4) {
+    background: linear-gradient(135deg, #c2410c, #ea580c);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.dashboard-card h3 {
+    color: rgba(255,255,255,.9);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.dashboard-card h2,
+.dashboard-card p {
+    color: white;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+/* =====================================
+   7. ROLE TABS
+===================================== */
+
+.role-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    padding: 10px;
+    margin: 25px 0;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    box-shadow: var(--shadow-sm);
+}
+
+.role-tabs button {
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+
+    background: #f1f5f9;
+    color: var(--text-muted);
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.role-tabs button:hover,
+.role-tabs button.active {
+    background: linear-gradient(135deg, #075985, #0284c7);
+    color: white;
+    box-shadow: var(--shadow-md);
+}
+
+/* =====================================
+   8. FORM DESIGN
+===================================== */
+
+form,
+.form-container,
+.admin-login {
+    width: 100%;
+    max-width: 720px;
+
+    margin: 30px auto;
+    padding: 35px;
+
+    background: white;
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    box-shadow: var(--shadow-md);
+}
+
+.form-container h1,
+.form-container h2,
+.admin-login h1,
+.admin-login h2 {
+    color: var(--primary-dark);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    color: var(--text-muted);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin: 12px 0 6px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px 16px;
+
+    margin: 5px 0 17px;
+
+    border: 1.5px solid #cbd5e1;
+    border-radius: 11px;
+
+    background: #f8fafc;
+    color: var(--text-main);
+
+    font-size: 15px;
+    outline: none;
+
+    transition: .25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    background: white;
+
+    box-shadow: 0 0 0 4px rgba(2,132,199,.13);
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* =====================================
+   9. BUTTONS
+===================================== */
+
+button,
+.btn-primary {
+    font-weight: 700;
+}
+
+button[type="submit"],
+.btn-primary {
+    padding: 14px 25px;
+
+    background: linear-gradient(
+        120deg,
+        #075985,
+        #0284c7,
+        #0d9488
+    );
+
+    color: white;
+    border: none;
+    border-radius: 11px;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    box-shadow: 0 7px 20px rgba(2,132,199,.22);
+}
+
+button[type="submit"]:hover,
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(2,132,199,.3);
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =====================================
+   10. TABLE DESIGN
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    margin: 25px 0;
+
+    background: white;
+    border-radius: 15px;
+
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+thead {
+    background: linear-gradient(120deg, #075985, #0284c7);
+}
+
+th {
+    padding: 17px;
+    color: white;
+
+    text-align: left;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+td {
+    padding: 15px;
+    color: var(--text-muted);
+
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f0f9ff;
+}
+
+/* =====================================
+   11. PROFILE CARDS
+===================================== */
+
+.profile-card {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px;
+
+    background: white;
+    border-radius: 22px;
+
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+
+    text-align: center;
+    transition: .3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.profile-card h2 {
+    color: var(--primary-dark);
+    margin: 15px 0;
+}
+
+.profile-card p {
+    color: var(--text-muted);
+    margin: 10px 0;
+}
+
+/* =====================================
+   12. APPOINTMENT MODULE
+===================================== */
+
+.appointment-container,
+.appointment-card {
+    padding: 25px;
+    margin: 20px 0;
+
+    background: white;
+    border-radius: 18px;
+
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+
+    transition: .3s;
+}
+
+.appointment-card:hover,
+.appointment-container:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.appointment-card h3 {
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   13. MEDICAL RECORDS
+===================================== */
+
+.medical-records,
+.medical-record-card {
+    padding: 25px;
+    margin: 20px 0;
+
+    background: white;
+    border-radius: 18px;
+
+    border-left: 5px solid var(--accent);
+    box-shadow: var(--shadow-sm);
+}
+
+.medical-record-card h3 {
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   14. PHARMACY MODULE
+===================================== */
+
+.pharmacy-container,
+.medicine-card {
+    padding: 25px;
+    margin: 20px 0;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    box-shadow: var(--shadow-sm);
+    transition: .3s;
+}
+
+.medicine-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.medicine-card h3 {
+    color: var(--primary-dark);
+}
+
+/* =====================================
+   15. BILLING MODULE
+===================================== */
+
+.billing-container {
+    width: 94%;
+    max-width: 1200px;
+
+    margin: 35px auto;
+    padding: 30px;
+
+    background: white;
+    border-radius: 22px;
+
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+}
+
+.bill-card {
+    padding: 28px;
+    margin: 20px 0;
+
+    border-radius: 18px;
+
+    background: linear-gradient(
+        135deg,
+        #075985,
+        #0284c7
+    );
+
+    color: white;
+    box-shadow: var(--shadow-md);
+}
+
+.bill-card h2,
+.bill-card h3,
+.bill-card p {
+    color: white;
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   16. AI DISEASE PREDICTION
+===================================== */
+
+.prediction-container {
+    width: 94%;
+    max-width: 1150px;
+
+    margin: 35px auto;
+    padding: 35px;
+
+    background: white;
+
+    border-radius: 24px;
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow-md);
+}
+
+.prediction-container h1 {
+    color: var(--primary-dark);
+    margin-bottom: 25px;
+}
+
+.symptom-row {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+    margin: 18px 0;
+    flex-wrap: wrap;
+}
+
+.symptom-row input,
+.symptom-row select {
+    flex: 1;
+    min-width: 180px;
+}
+
+.prediction-result {
+    padding: 28px;
+    margin-top: 25px;
+
+    background: linear-gradient(135deg, #e0f2fe, #ccfbf1);
+
+    border: 1px solid #bae6fd;
+    border-radius: 18px;
+}
+
+.prediction-card {
+    padding: 25px;
+    margin: 18px 0;
+
+    background: white;
+    border-radius: 16px;
+
+    border-left: 5px solid var(--primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.prediction-card h3 {
+    color: var(--primary-dark);
+}
+
+/* =====================================
+   17. AI CHATBOT
+===================================== */
+
+.chatbot-container {
+    width: 94%;
+    max-width: 1050px;
+
+    margin: 35px auto;
+    padding: 30px;
+
+    background: white;
+
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    box-shadow: var(--shadow-md);
+}
+
+.chatbot-container h1 {
+    color: var(--primary-dark);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.chat-window {
+    height: 450px;
+    overflow-y: auto;
+
+    padding: 22px;
+
+    background: #f0f9ff;
+    border: 1px solid #dbeafe;
+
+    border-radius: 18px;
+}
+
+.user,
+.bot {
+    max-width: 75%;
+    width: fit-content;
+
+    padding: 14px 18px;
+    margin: 15px 0;
+
+    border-radius: 16px;
+    font-size: 14px;
+
+    box-shadow: var(--shadow-sm);
+}
+
+.user {
+    margin-left: auto;
+    background: linear-gradient(135deg, #075985, #0284c7);
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.bot {
+    margin-right: auto;
+    background: white;
+    color: var(--text-main);
+    border: 1px solid var(--border);
+    border-bottom-left-radius: 4px;
+}
+
+.chatbot-container form {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.chatbot-container input {
+    flex: 1;
+    margin: 15px 0 0;
+}
+
+.chatbot-container button {
+    margin-top: 15px;
+    white-space: nowrap;
+}
+
+/* =====================================
+   18. REPORT GENERATION
+===================================== */
+
+.reports-container {
+    width: 94%;
+    max-width: 1400px;
+
+    margin: 35px auto;
+    padding: 35px;
+
+    background: white;
+    border-radius: 22px;
+
+    box-shadow: var(--shadow-md);
+}
+
+.reports-container h1 {
+    color: var(--primary-dark);
+    margin-bottom: 25px;
+}
+
+.report-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.report-buttons button {
+    padding: 18px;
+    border: none;
+    border-radius: 13px;
+
+    background: linear-gradient(120deg, #075985, #0284c7);
+    color: white;
+
+    font-weight: 800;
+}
+
+/* =====================================
+   19. ALERT MESSAGES
+===================================== */
+
+.success,
+.success-message {
+    padding: 14px;
+    margin: 15px 0;
+
+    color: #065f46;
+    background: #d1fae5;
+
+    border: 1px solid #a7f3d0;
+    border-radius: 10px;
+}
+
+.error,
+.error-message {
+    padding: 14px;
+    margin: 15px 0;
+
+    color: #9f1239;
+    background: #ffe4e6;
+
+    border: 1px solid #fecdd3;
+    border-radius: 10px;
+}
+
+/* =====================================
+   20. GENERAL BUTTONS
+===================================== */
+
+.btn-success {
+    background: var(--success);
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 9px;
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 9px;
+}
+
+.btn-warning {
+    background: var(--warning);
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 9px;
+}
+
+/* =====================================
+   21. LINKS
+===================================== */
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+/* =====================================
+   22. ANIMATIONS
+===================================== */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: .75;
+    }
+}
+
+.dashboard-card,
+.profile-card,
+.appointment-card,
+.prediction-card,
+.bill-card,
+.medicine-card {
+    animation: fadeUp .5s ease both;
+}
+
+/* =====================================
+   23. SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#0284c7, #0d9488);
+    border-radius: 20px;
+}
+
+/* =====================================
+   24. TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-links,
+    .role-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard,
+    .admin-dashboard,
+    .doctor-dashboard,
+    .patient-dashboard {
+        padding: 25px;
+    }
+}
+
+/* =====================================
+   25. MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 640px) {
+
+    .navbar,
+    nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .navbar a,
+    nav a {
+        margin: 4px;
+    }
+
+    .home {
+        padding: 55px 18px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .home-links,
+    .role-links,
+    .dashboard-cards,
+    .report-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard,
+    .admin-dashboard,
+    .doctor-dashboard,
+    .patient-dashboard,
+    .portal-page {
+        width: 95%;
+        padding: 18px;
+        margin: 20px auto;
+    }
+
+    form,
+    .form-container,
+    .admin-login {
+        padding: 22px 17px;
+    }
+
+    .role-tabs {
+        grid-template-columns: 1fr;
+    }
+
+    .chatbot-container {
+        padding: 18px;
+    }
+
+    .chat-window {
+        height: 400px;
+        padding: 12px;
+    }
+
+    .user,
+    .bot {
+        max-width: 95%;
+    }
+
+    .chatbot-container form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .chatbot-container button {
+        width: 100%;
+    }
+
+    .symptom-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* =====================================
+   26. SMALL MOBILE
+===================================== */
+
+@media (max-width: 400px) {
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .home h1 {
+        font-size: 27px;
+    }
+
+    .dashboard-card {
+        padding: 20px;
+    }
+
+    .dashboard-card h2,
+    .dashboard-card p {
+        font-size: 28px;
+    }
+
+    .form-container {
+        padding: 18px;
+    }
+}
+
+/* =====================================
+   27. LARGE LAPTOP / DESKTOP
+===================================== */
+
+@media (min-width: 1500px) {
+
+    .dashboard,
+    .admin-dashboard,
+    .doctor-dashboard,
+    .patient-dashboard,
+    .reports-container {
+        max-width: 1750px;
+        padding: 45px;
+    }
+
+    .dashboard-cards {
+        gap: 28px;
+    }
+}

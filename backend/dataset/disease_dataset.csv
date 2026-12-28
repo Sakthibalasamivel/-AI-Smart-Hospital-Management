@@ -1,0 +1,17 @@
+fever,cough,headache,fatigue,body_pain,sore_throat,disease
+1,1,1,1,1,1,Flu-like illness
+1,1,0,1,0,1,Flu-like illness
+1,0,1,1,1,0,Flu-like illness
+1,1,1,0,1,0,Flu-like illness
+0,1,0,0,0,1,Common cold
+0,1,1,0,0,1,Common cold
+0,1,0,1,0,1,Common cold
+0,1,1,0,1,1,Common cold
+0,0,1,1,0,0,Migraine-like symptoms
+0,0,1,0,0,0,Migraine-like symptoms
+0,0,1,1,1,0,Migraine-like symptoms
+0,0,1,0,1,0,Migraine-like symptoms
+0,0,0,1,1,0,Fatigue pattern
+0,0,0,1,0,0,Fatigue pattern
+0,0,0,1,1,1,Fatigue pattern
+0,0,0,1,0,1,Fatigue pattern
